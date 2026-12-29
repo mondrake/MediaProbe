@@ -43,7 +43,7 @@ class MediaProbeTestCaseBase extends TestCase
         return new StubRootBlock($collection, $this->createMock(Logger::class));
     }
 
-    public function dumpElement(ElementInterface $element)
+    public function dumpElement(ElementInterface $element): void
     {
         dump($element->asArray(new DefaultDumper()));
 /*        if ($element instanceof EntryInterface) {

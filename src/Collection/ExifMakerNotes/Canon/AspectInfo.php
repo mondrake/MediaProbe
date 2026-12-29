@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class AspectInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonAspectInfo',
   'title' => 'Canon AspectInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

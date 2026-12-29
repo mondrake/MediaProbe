@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class ColorData8 extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonColorData8',
   'title' => 'Canon Color Data8',
   'handler' => 'FileEye\\MediaProbe\\Block\\Exif\\Vendor\\Canon\\ColorDataMap',

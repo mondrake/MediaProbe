@@ -10,14 +10,14 @@ use FileEye\MediaProbe\Utility\ConvertTime;
 
 class EntryAsciiTest extends EntryTestBase
 {
-    public function testReturnValues()
+    public function testReturnValues(): void
     {
         $entry = new Ascii($this->mockParentElement, new DataString('foo bar baz' . chr(0)));
         $this->assertEquals(12, $entry->getComponents());
         $this->assertEquals('foo bar baz', $entry->getValue());
     }
 
-    public function testTime()
+    public function testTime(): void
     {
         $entry = new Time($this->mockParentElement, new DataString('1970:01:01 00:00:10' . chr(0)));
         $this->assertEquals(20, $entry->getComponents());
@@ -62,7 +62,7 @@ class EntryAsciiTest extends EntryTestBase
         $this->assertEquals('2007:04:24 00:30:00' . chr(0), $entry->toBytes());
     }
 
-    public function testCopyright()
+    public function testCopyright(): void
     {
         $entry = new IfdCopyright($this->mockParentElement, new DataString(chr(0)));
 

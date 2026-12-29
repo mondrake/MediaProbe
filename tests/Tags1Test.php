@@ -8,7 +8,7 @@ use FileEye\MediaProbe\Media;
 
 class Tags1Test extends MediaProbeTestCaseBase
 {
-    public function testTags()
+    public function testTags(): void
     {
         $media = Media::createFromFile(dirname(__FILE__) . '/media-samples/image/test-tags-1.jpg', null, 'error');
         $jpeg = $media->getElement("jpeg");

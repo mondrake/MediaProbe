@@ -12,7 +12,7 @@ final class DataWindow extends DataElement
      *
      * @var DataElement
      */
-    private $underlyingDataElement;
+    private DataElement $underlyingDataElement;
 
     /**
      * Construct a new data window with the data supplied.

@@ -46,7 +46,7 @@ class HexDump
         return $ret;
     }
 
-    public static function dumpHexFormatted(string $data, string $newline = "\n")
+    public static function dumpHexFormatted(string $data, string $newline = "\n"): string
     {
         static $from = '';
         static $to = '';

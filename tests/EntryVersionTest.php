@@ -7,7 +7,7 @@ use FileEye\MediaProbe\Entry\Version;
 
 class EntryVersionTest extends EntryTestBase
 {
-    public function testVersion()
+    public function testVersion(): void
     {
         $entry = new Version($this->mockParentElement, new DataString('0000'));
         $this->assertEquals(0.0, $entry->getValue());

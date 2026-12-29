@@ -40,34 +40,34 @@ class SpecCompiler
     /**
      * Map of expected collection level array keys.
      */
-    private $collectionKeys = ['items'];
+    private array $collectionKeys = ['items'];
 
     /** @var Filesystem */
-    private $fs;
+    private Filesystem $fs;
 
     /** @var Finder */
-    private $finder;
+    private Finder $finder;
 
     /**
      * The compiled MediaProbe specification map.
      *
      * @var array
      */
-    private $map = [];
+    private array $map = [];
 
     /**
      * MediaProbe supported primitive data formats.
      *
      * @var array
      */
-    private $formats = [];
+    private array $formats = [];
 
     /**
      * Exiftool supported primitive data formats.
      *
      * @var array
      */
-    private $exiftoolFormats = [];
+    private array $exiftoolFormats = [];
 
     /**
      * Constructs a SpecCompiler object.
@@ -90,8 +90,13 @@ class SpecCompiler
      *            the directory where the compiled PHP specification file will
      *            be stored.
      */
-    public function compile($yamlDirectory = null, $resourcesDirectory = null, $namespace = null, $collection_path = null, $collection_namespace = null)
-    {
+    public function compile(
+        ?string $yamlDirectory = null,
+        ?string $resourcesDirectory = null,
+        ?string $namespace = null,
+        ?string $collection_path = null,
+        ?string $collection_namespace = null,
+    ): void {
         $yamlDirectory = $yamlDirectory ?: __DIR__ . static::DEFAULT_SPEC_PATH;
         $resourcesDirectory = $resourcesDirectory ?: __DIR__ . static::DEFAULT_COLLECTION_PATH;
         $namespace = $namespace ?: static::DEFAULT_COLLECTION_NAMESPACE;
@@ -144,7 +149,7 @@ class CollectionIndex extends CollectionBase {
       return __NAMESPACE__;
   }
 
-  public static \$map =
+  public static array \$map =
 DATA;
         $data .= ' ';
         $data .= preg_replace('/\s+$/m', '', var_export($this->map, true)) . ';';
@@ -164,7 +169,7 @@ DATA;
      * @param SplFileInfo $file
      *            the YAML specification file being processed.
      */
-    protected function mapCollection(array $input, SplFileInfo $file, string $collection_path, string $collection_namespace)
+    protected function mapCollection(array $input, SplFileInfo $file, string $collection_path, string $collection_namespace): void
     {
         // Check validity of collection keys.
         $diff = array_diff($this->collectionKeys, array_intersect(array_keys($input), $this->collectionKeys));
@@ -348,7 +353,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class $class_name extends CollectionBase {
 
-  protected static \$map =
+  protected static array \$map =
 DATA;
 
         $data .= ' ';
@@ -363,7 +368,7 @@ DATA;
         $this->fs->dumpFile($collection_path . "/" . implode("/", $parts) . "/$class_name.php", $data);
     }
 
-    private function processExiftoolEntry(array $input, array $item, $file): array
+    private function processExiftoolEntry(array $input, array $item, SplFileInfo $file): array
     {
         $output = $item;
         unset($output['compiler']);
@@ -398,7 +403,7 @@ DATA;
         return $output;
     }
 
-    private function format2Id($input, string $type, string $item_name, SplFileInfo $file): array
+    private function format2Id(mixed $input, string $type, string $item_name, SplFileInfo $file): array
     {
         if ($type === 'base') {
             $temp = [];

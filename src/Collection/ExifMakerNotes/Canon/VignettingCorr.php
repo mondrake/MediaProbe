@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class VignettingCorr extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonVignettingCorr',
   'title' => 'Canon VignettingCorr',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

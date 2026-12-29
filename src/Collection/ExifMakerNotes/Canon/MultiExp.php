@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class MultiExp extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonMultiExp',
   'title' => 'Canon MultiExp',
   'handler' => 'FileEye\\MediaProbe\\Block\\Map',

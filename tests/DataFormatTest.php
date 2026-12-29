@@ -7,7 +7,7 @@ use FileEye\MediaProbe\Data\DataFormat;
 
 class DataFormatTest extends MediaProbeTestCaseBase
 {
-    public function testGetName()
+    public function testGetName(): void
     {
         $this->assertSame('Ascii', DataFormat::getName(DataFormat::ASCII));
         $this->assertSame('Float', DataFormat::getName(DataFormat::FLOAT));
@@ -17,7 +17,7 @@ class DataFormatTest extends MediaProbeTestCaseBase
         $format = DataFormat::getName(100);
     }
 
-    public function testGetIdFromName()
+    public function testGetIdFromName(): void
     {
         $this->assertSame(DataFormat::ASCII, DataFormat::getFromName('Ascii'));
         $this->assertSame(DataFormat::FLOAT, DataFormat::getFromName('Float'));
@@ -27,7 +27,7 @@ class DataFormatTest extends MediaProbeTestCaseBase
         $format = DataFormat::getFromName('UnexistingFormat');
     }
 
-    public function testGetSize()
+    public function testGetSize(): void
     {
         $this->assertSame(1, DataFormat::getSize(DataFormat::ASCII));
         $this->assertSame(4, DataFormat::getSize(DataFormat::FLOAT));

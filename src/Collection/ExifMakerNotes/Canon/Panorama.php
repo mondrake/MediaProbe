@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Panorama extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonPanorama',
   'title' => 'Panorama Information',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

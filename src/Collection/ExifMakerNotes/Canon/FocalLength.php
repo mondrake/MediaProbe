@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class FocalLength extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonFocalLength',
   'title' => 'Canon Focal Length',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

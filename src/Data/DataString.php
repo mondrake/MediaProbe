@@ -14,7 +14,7 @@ final class DataString extends DataElement
      *
      * @var string
      */
-    private $data;
+    private string $data;
 
     /**
      * Construct a new DataString object with the data supplied.

@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class SerialInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonSerialInfo',
   'title' => 'Canon SerialInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\IndexMap',

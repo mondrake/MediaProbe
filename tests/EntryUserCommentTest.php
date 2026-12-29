@@ -8,7 +8,7 @@ use FileEye\MediaProbe\Entry\ExifUserComment;
 class EntryUserCommentTest extends EntryTestBase
 {
 
-    public function testUsercomment()
+    public function testUsercomment(): void
     {
         $entry = new ExifUserComment($this->mockParentElement, new DataString("\x0\x0\x0\x0\x0\x0\x0\x0"));
         $this->assertEquals(8, $entry->getComponents());

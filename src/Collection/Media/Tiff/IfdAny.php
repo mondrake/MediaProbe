@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class IfdAny extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'A catchall generic IFD definition, used as a fallback to describe tags that are not expected in a specific IFD.',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',
   'defaultItemCollection' => 'Media\\Tiff\\Tag',

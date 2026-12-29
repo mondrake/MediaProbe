@@ -46,7 +46,7 @@ class ItemDefinition
      * Returns the class to manage the entry value.
      * @todo
      */
-    public static function getEntryClass($collection, $format): string
+    public static function getEntryClass(CollectionInterface $collection, mixed $format): string
     {
         // Return the specific entry class if defined, or fall back to
         // default class for the format.

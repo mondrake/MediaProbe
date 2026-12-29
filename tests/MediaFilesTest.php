@@ -6,9 +6,11 @@ use FileEye\MediaProbe\Data\DataFormat;
 use FileEye\MediaProbe\Data\DataString;
 use FileEye\MediaProbe\Media;
 use FileEye\MediaProbe\Model\BlockInterface;
+use FileEye\MediaProbe\Model\ElementInterface;
 use FileEye\MediaProbe\Model\EntryInterface;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\Finder\Finder;
+use Symfony\Component\Finder\SplFileInfo;
 use Symfony\Component\Yaml\Yaml;
 
 /**
@@ -29,7 +31,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
         parent::tearDown();
     }
 
-    public static function mediaFileProvider()
+    public static function mediaFileProvider(): array
     {
         $finder = new Finder();
         $finder->files()->in(dirname(__FILE__) . '/media-dumps/image')->name('*.dump.yml');
@@ -41,7 +43,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
     }
 
     #[DataProvider('mediaFileProvider')]
-    public function testParseFromFile($mediaDumpFile): void
+    public function testParseFromFile(SplFileInfo $mediaDumpFile): void
     {
         $this->testDump = Yaml::parse($mediaDumpFile->getContents());
 
@@ -71,7 +73,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
     }
 
     #[DataProvider('mediaFileProvider')]
-    public function testParse($mediaDumpFile): void
+    public function testParse(SplFileInfo $mediaDumpFile): void
     {
         $this->testDump = Yaml::parse($mediaDumpFile->getContents());
 
@@ -102,7 +104,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
     }
 
     #[DataProvider('mediaFileProvider')]
-    public function testRewriteThroughGd($mediaDumpFile)
+    public function testRewriteThroughGd(SplFileInfo $mediaDumpFile): void
     {
         $this->testDump = Yaml::parse($mediaDumpFile->getContents());
 
@@ -141,7 +143,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
     }
 
     #[DataProvider('mediaFileProvider')]
-    public function testRewrite($mediaDumpFile)
+    public function testRewrite(SplFileInfo $mediaDumpFile): void
     {
         $this->testDump = Yaml::parse($mediaDumpFile->getContents());
 
@@ -172,7 +174,7 @@ class MediaFilesTest extends MediaProbeTestCaseBase
         }
     }
 
-    protected function assertElement($expected, $element, $rewritten = false): void
+    protected function assertElement(array $expected, ElementInterface $element, bool $rewritten = false): void
     {
         if (in_array($element->getContextPath(), $this->testDump['skip']['mediaprobe'] ?? [])) {
             return;

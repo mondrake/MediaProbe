@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class AFConfig extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonAFConfig',
   'title' => 'Canon AF Config',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

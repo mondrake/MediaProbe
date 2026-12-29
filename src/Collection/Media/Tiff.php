@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Tiff extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'mimeType' => 'image/tiff',
   'DOMNode' => 'tiff',
   'id' => 'Media\\Tiff',

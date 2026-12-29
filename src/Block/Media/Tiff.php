@@ -176,7 +176,7 @@ class Tiff extends MediaTypeBlockBase
     /**
      * {@inheritdoc}
      */
-    public function toBytes($order = ConvertBytes::LITTLE_ENDIAN, $offset = 0): string
+    public function toBytes(int $order = ConvertBytes::LITTLE_ENDIAN, int $offset = 0): string
     {
         // TIFF byte order. 2 bytes running.
         if ($this->getByteOrder() == ConvertBytes::LITTLE_ENDIAN) {

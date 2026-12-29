@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class IfdInteroperability extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'InteropIFD',
   'title' => 'Interoperability IFD',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',

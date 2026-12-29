@@ -43,7 +43,7 @@ interface CollectionInterface
      *
      * @param string $item
      *   The item id.
-     * @param mixed $index
+     * @param int|string|null $index
      *   The item id index.
      * @todo xxx
      *
@@ -52,7 +52,7 @@ interface CollectionInterface
      */
     public function getItemCollection(
         string $item,
-        $index = 0,
+        int|string|null $index = 0,
         ?string $default_id = null,
         array $default_properties = [],
         ?int $components_count = null,
@@ -64,7 +64,7 @@ interface CollectionInterface
      *
      * @param string $item_name
      *   The item name.
-     * @param mixed $index
+     * @param int|string $index
      *   The item name index.
      *
      * @throws CollectionException
@@ -72,6 +72,6 @@ interface CollectionInterface
      */
     public function getItemCollectionByName(
         string $item_name,
-        mixed $index = 0,
+        int|string $index = 0,
     ): CollectionInterface;
 }

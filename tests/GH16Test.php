@@ -28,7 +28,7 @@ class GH16Test extends MediaProbeTestCaseBase
         parent::tearDown();
     }
 
-    public function testThisDoesNotWorkAsExpected()
+    public function testThisDoesNotWorkAsExpected(): void
     {
         // Parse test file.
         $media = Media::createFromFile($this->file);

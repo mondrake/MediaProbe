@@ -12,7 +12,7 @@ abstract class CollectionBase implements CollectionInterface
     /**
      * The collection map.
      */
-    protected static $map;
+    protected static array $map;
 
     /**
      * The overridden properties with their overriden values.
@@ -85,7 +85,7 @@ abstract class CollectionBase implements CollectionInterface
 
     public function getItemCollection(
         string $item,
-        $index = 0,
+        int|string|null $index = 0,
         ?string $default_id = null,
         array $default_properties = [],
         ?int $components_count = null,
@@ -113,7 +113,7 @@ abstract class CollectionBase implements CollectionInterface
 
     public function getItemCollectionByName(
         string $item_name,
-        mixed $index = 0,
+        int|string $index = 0,
     ): CollectionInterface {
         if (!isset($this->getPropertyValue('itemsByName')[$item_name][$index])) {
             throw new CollectionException('Missing collection for item \'%s\' in \'%s\'', $item_name, $this->getPropertyValue('id'));

@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Jpeg extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'mimeType' => 'image/jpeg',
   'DOMNode' => 'jpeg',
   'id' => 'Media\\Jpeg',

@@ -238,7 +238,7 @@ abstract class ElementBase implements ElementInterface, LoggerInterface
         return true;
     }
 
-    public function log($level, $message, array $context = []): void
+    public function log(mixed $level, mixed $message, array $context = []): void
     {
         $context['path'] = $this->getContextPath();
         $root_element = $this->getRootElement();

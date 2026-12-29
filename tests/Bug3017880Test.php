@@ -17,7 +17,7 @@ use FileEye\MediaProbe\Model\EntryInterface;
 
 class Bug3017880Test extends MediaProbeTestCaseBase
 {
-    public function testThisDoesNotWorkAsExpected()
+    public function testThisDoesNotWorkAsExpected(): void
     {
         $filename = dirname(__FILE__) . '/media-samples/image/bug3017880.jpg';
 

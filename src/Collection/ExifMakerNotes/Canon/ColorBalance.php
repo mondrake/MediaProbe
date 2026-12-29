@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class ColorBalance extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonColorBalance',
   'title' => 'Canon Color Balance',
   'handler' => 'FileEye\\MediaProbe\\Block\\Map',

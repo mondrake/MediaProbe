@@ -29,7 +29,7 @@ class GH21Test extends MediaProbeTestCaseBase
         parent::tearDown();
     }
 
-    public function testThisDoesNotWorkAsExpected()
+    public function testThisDoesNotWorkAsExpected(): void
     {
         $input_media = Media::createFromFile($this->file);
         $input_jpeg = $input_media->getElement("jpeg");

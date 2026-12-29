@@ -26,7 +26,7 @@ class SpecTest extends MediaProbeTestCaseBase
     /**
      * Tests the pre-compiled default specifications set.
      */
-    public function testDefaultSpec()
+    public function testDefaultSpec(): void
     {
         $tiffStub = new StubRootBlock(CollectionFactory::get('Media\Tiff'), $this->createMock(Logger::class));
         $ifd_0 = new Ifd(
@@ -100,7 +100,7 @@ class SpecTest extends MediaProbeTestCaseBase
     /**
      * Tests the Spec::getEntryClass method.
      */
-    public function testGetEntryClass()
+    public function testGetEntryClass(): void
     {
         $this->assertEquals(ExifUserComment::class, CollectionFactory::get('Media\\Tiff\\IfdExif')->getItemCollection(0x9286)->getPropertyValue('entryClass'));
         $this->assertEquals(Time::class, CollectionFactory::get('Media\\Tiff\\IfdExif')->getItemCollection(0x9003)->getPropertyValue('entryClass'));
@@ -111,7 +111,7 @@ class SpecTest extends MediaProbeTestCaseBase
      * Tests getting decoded TAG text from TAG values.
      */
     #[DataProvider('getTagTextProvider')]
-    public function testGetTagText($expected_text, $expected_class, $parent_collection_id, $tag_name, string $args, $brief = false)
+    public function testGetTagText(mixed $expected_text, mixed $expected_class, mixed $parent_collection_id, mixed $tag_name, string $args, mixed $brief = false): void
     {
         $stubRoot = $this->getStubRoot();
         $ifd = new Ifd(
@@ -147,7 +147,7 @@ class SpecTest extends MediaProbeTestCaseBase
     /**
      * Data provider for testGetTagText.
      */
-    public static function getTagTextProvider()
+    public static function getTagTextProvider(): array
     {
         return [
             'IFD0/PlanarConfiguration - value 1' => [
@@ -255,7 +255,7 @@ class SpecTest extends MediaProbeTestCaseBase
         ];
     }
 
-    public function testJpegSegmentIds()
+    public function testJpegSegmentIds(): void
     {
         $collection = CollectionFactory::get('Media\Jpeg');
         $this->assertEquals(0xC0, $collection->getItemCollectionByName('SOF0')->getPropertyValue('item'));
@@ -270,7 +270,7 @@ class SpecTest extends MediaProbeTestCaseBase
         $item_collection = $collection->getItemCollectionByName('missing');
     }
 
-    public function testJpegSegmentNames()
+    public function testJpegSegmentNames(): void
     {
         $collection = CollectionFactory::get('Media\Jpeg');
         $this->assertEquals('SOF0', $collection->getItemCollection(0xC0)->getPropertyValue('name'));
@@ -282,7 +282,7 @@ class SpecTest extends MediaProbeTestCaseBase
         $item_collection = $collection->getItemCollection(100);
     }
 
-    public function testJpegSegmentTitles()
+    public function testJpegSegmentTitles(): void
     {
         $collection = CollectionFactory::get('Media\Jpeg');
         $this->assertEquals('Start of frame (baseline DCT)', $collection->getItemCollection(0xC0)->getPropertyValue('title'));

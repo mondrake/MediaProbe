@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class TimeInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonTimeInfo',
   'title' => 'Canon TimeInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Map',

@@ -14,7 +14,7 @@ class CollectionIndex extends CollectionBase {
       return __NAMESPACE__;
   }
 
-  public static $map = array (
+  public static array $map = array (
   'id' => 'CollectionIndex',
   'collections' =>
   array (

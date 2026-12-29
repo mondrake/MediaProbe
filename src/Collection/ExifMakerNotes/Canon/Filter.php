@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Filter extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Canon Filter',
   'handler' => 'FileEye\\MediaProbe\\Block\\Exif\\Vendor\\Canon\\Filter',
   'DOMNode' => 'filter',

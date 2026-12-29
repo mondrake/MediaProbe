@@ -18,7 +18,7 @@ class NumberRationalTest extends NumberTestCase
         $this->max = '4294967295';
     }
 
-    public function testBase()
+    public function testBase(): void
     {
         $this->num->setDataElement($this->toDataString([[1, 2]]));
         $this->assertTrue($this->num->isValid());
@@ -31,31 +31,31 @@ class NumberRationalTest extends NumberTestCase
         $this->assertSame([0.75, 0], $this->num->getValue());
     }
 
-    public function testUnderflow()
+    public function testUnderflow(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([[-1, 2]]));
     }
 
-    public function testUnderflowMultiComponent()
+    public function testUnderflowMultiComponent(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([[3, 4], [-1, 2], [7, 8]]));
     }
 
-    public function testOverflow()
+    public function testOverflow(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([[3, 4], [4294967296, 1]]));
     }
 
-    public function testOverflowMultiComponent()
+    public function testOverflowMultiComponent(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([[3, 4], [1, 4294967296]]));
     }
 
-    public function testReturnValues()
+    public function testReturnValues(): void
     {
         $this->num->setDataElement($this->toDataString([[1, 2], [3, 4], [5, 6]]));
         $this->assertSame([[1, 2], [3, 4], [5, 6]], $this->num->getValue(['format' => 'parsed']));

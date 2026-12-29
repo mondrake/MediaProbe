@@ -28,7 +28,7 @@ class Undefined extends EntryBase
         $format = $options['format'] ?? null;
         if ($format === 'exiftool') {
             $val = str_split($this->dataElement->getBytes());
-            array_walk($val, function (&$value) {
+            array_walk($val, function (mixed &$value): void {
                 $value = ord($value);
             });
             return implode(' ', $val);

@@ -92,7 +92,7 @@ class FilterInfoIndex extends Index
     /**
      * {@inheritdoc}
      */
-    public function toBytes(int $byte_order = ConvertBytes::LITTLE_ENDIAN, int $offset = 0, $has_next_ifd = false): string
+    public function toBytes(int $byte_order = ConvertBytes::LITTLE_ENDIAN, int $offset = 0, bool $has_next_ifd = false): string
     {
         // Marker header.
         $bytes = $this->getElement("rawData[@name = 'filterHeader']")->toBytes($byte_order);

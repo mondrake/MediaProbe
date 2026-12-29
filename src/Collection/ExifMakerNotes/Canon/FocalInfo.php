@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class FocalInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonFocalInfo',
   'title' => 'Canon FocalInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',

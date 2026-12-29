@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class MakerNote extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'Apple',
   'title' => 'Apple Maker Notes',
   'DOMNode' => 'makerNote',

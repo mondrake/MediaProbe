@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class SegmentSos extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'SOS',
   'title' => 'JPEG Start of scan',
   'payload' => 'scan',

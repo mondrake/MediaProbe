@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Format extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'MediaProbe supported data formats',
   'id' => 'Format',
   'handler' => 'FileEye\\MediaProbe\\Block\\Format',

@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class SegmentCom extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'COM',
   'title' => 'JPEG Comment',
   'payload' => 'variable',

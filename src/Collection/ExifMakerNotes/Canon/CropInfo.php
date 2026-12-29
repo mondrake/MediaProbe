@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class CropInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonCropInfo',
   'title' => 'Canon CropInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

@@ -32,7 +32,7 @@ class ReadWriteTest extends MediaProbeTestCaseBase
     }
 
     #[DataProvider('writeEntryProvider')]
-    public function testWriteRead(array $entries)
+    public function testWriteRead(array $entries): void
     {
         $media = Media::createFromFile(dirname(__FILE__) . '/media-samples/image/no-exif.jpg', null, 'error');
         $jpeg = $media->getElement("jpeg");
@@ -115,7 +115,7 @@ class ReadWriteTest extends MediaProbeTestCaseBase
         }
     }
 
-    public static function writeEntryProvider()
+    public static function writeEntryProvider(): array
     {
         return [
             'Byte Read/Write Tests' => [

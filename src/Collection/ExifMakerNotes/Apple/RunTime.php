@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class RunTime extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'AppleRuntime',
   'title' => 'Apple Runtime',
   'handler' => 'FileEye\\MediaProbe\\Block\\Exif\\Vendor\\Apple\\RunTime',

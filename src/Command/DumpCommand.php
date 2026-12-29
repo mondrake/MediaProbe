@@ -11,6 +11,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\Finder\Finder;
+use Symfony\Component\Finder\SplFileInfo;
 use Symfony\Component\Process\Process;
 use Symfony\Component\Yaml\Yaml;
 
@@ -22,7 +23,7 @@ class DumpCommand extends Command
     /**
      * {@inheritdoc}
      */
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->setName('dump')
@@ -109,7 +110,7 @@ class DumpCommand extends Command
         return(0);
     }
 
-    protected function fileToTestDumpArray($file): array
+    protected function fileToTestDumpArray(SplFileInfo $file): array
     {
         $yaml = [];
 

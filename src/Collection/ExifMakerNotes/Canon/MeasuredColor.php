@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class MeasuredColor extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonMeasuredColor',
   'title' => 'Canon Measured Color',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',
