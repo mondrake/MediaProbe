@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class IfdExif extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'ExifIFD',
   'title' => 'Exif IFD',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',

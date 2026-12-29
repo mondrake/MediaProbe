@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class CameraInfo450D extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonCameraInfo450D',
   'title' => 'Canon CameraInfo450D',
   'handler' => 'FileEye\\MediaProbe\\Block\\Exif\\Vendor\\Canon\\CameraInfoMap',

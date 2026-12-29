@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Thumbnail extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Thumbnail',
   'handler' => 'FileEye\\MediaProbe\\Block\\Thumbnail',
   'DOMNode' => 'thumbnail',

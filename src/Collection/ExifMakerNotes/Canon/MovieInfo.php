@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class MovieInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonMovieInfo',
   'title' => 'Canon Movie Info',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

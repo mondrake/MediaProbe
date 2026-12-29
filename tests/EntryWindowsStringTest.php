@@ -7,7 +7,7 @@ use FileEye\MediaProbe\Entry\WindowsString;
 
 class EntryWindowsStringTest extends EntryTestBase
 {
-    public function testWindowsString()
+    public function testWindowsString(): void
     {
         $test_str = 'Tést' . chr(0);
         $test_str_ucs2 = mb_convert_encoding($test_str, 'UCS-2LE', 'auto');

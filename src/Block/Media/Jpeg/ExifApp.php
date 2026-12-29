@@ -42,7 +42,7 @@ class ExifApp extends BlockBase
     /**
      * Determines if the data is an EXIF segment.
      */
-    public static function isExifSegment(DataElement $dataElement, $offset = 0): bool
+    public static function isExifSegment(DataElement $dataElement, int $offset = 0): bool
     {
         // There must be at least 6 bytes for the Exif header.
         if ($dataElement->getSize() - $offset < strlen(static::EXIF_HEADER)) {

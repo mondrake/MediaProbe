@@ -11,10 +11,10 @@ use Symfony\Component\Filesystem\Filesystem;
 class SpecCompilerTest extends MediaProbeTestCaseBase
 {
     /** @var Filesystem */
-    private $fs;
+    private Filesystem $fs;
 
     /** @var string */
-    private $testResourceDirectory;
+    private string $testResourceDirectory;
 
     /**
      * {@inheritdoc}
@@ -37,9 +37,25 @@ class SpecCompilerTest extends MediaProbeTestCaseBase
         parent::tearDown();
     }
 
-    public function testFake()
+    public function testGeneratedCollectionsHaveTypedMaps(): void
     {
-        $this->assertTrue(true);
+        $namespace = 'FileEye\\MediaProbe\\Test\\TestClasses';
+        $specDirectory = dirname(__DIR__) . '/specs';
+
+        $compiler = new \FileEye\MediaProbe\Utility\SpecCompiler();
+        $compiler->compile(
+            $specDirectory,
+            $this->testResourceDirectory,
+            $namespace,
+            $this->testResourceDirectory,
+            $namespace,
+        );
+
+        $index = file_get_contents($this->testResourceDirectory . '/CollectionIndex.php');
+        $format = file_get_contents($this->testResourceDirectory . '/Format.php');
+
+        $this->assertStringContainsString('public static array $map =', $index);
+        $this->assertStringContainsString('protected static array $map =', $format);
     }
 
     /**

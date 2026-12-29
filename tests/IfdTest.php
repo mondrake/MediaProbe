@@ -13,7 +13,7 @@ use FileEye\MediaProbe\Entry\Time;
 
 class IfdTest extends MediaProbeTestCaseBase
 {
-    public function testIfd()
+    public function testIfd(): void
     {
         $tiff_mock = $this->getStubRoot('tiff');
         $ifd = new Ifd(

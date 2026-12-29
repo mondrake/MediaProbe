@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class PSInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonPSInfo',
   'title' => 'Canon PSInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\IndexMap',

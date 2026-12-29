@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class ExposureInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonExposureInfo',
   'title' => 'Canon ExposureInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

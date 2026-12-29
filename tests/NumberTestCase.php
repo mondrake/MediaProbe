@@ -14,7 +14,7 @@ abstract class NumberTestCase extends EntryTestBase
     protected string $max;
     protected NumberBase $num;
 
-    public function testBase()
+    public function testBase(): void
     {
         $this->num->setDataElement($this->toDataString([0]));
         $this->assertTrue($this->num->isValid());
@@ -25,31 +25,31 @@ abstract class NumberTestCase extends EntryTestBase
         $this->assertEquals([$this->min, $this->max], $this->num->getValue());
     }
 
-    public function testUnderflow()
+    public function testUnderflow(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([bcsub($this->min, '1')]));
     }
 
-    public function testUnderflowMultiComponent()
+    public function testUnderflowMultiComponent(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([0, bcsub($this->min, '1')]));
     }
 
-    public function testOverflow()
+    public function testOverflow(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([bcadd($this->max, '1')]));
     }
 
-    public function testOverflowMultiComponent()
+    public function testOverflowMultiComponent(): void
     {
         $this->expectException(DataException::class);
         $this->num->setDataElement($this->toDataString([0, bcadd($this->max, '1')]));
     }
 
-    public function testReturnValues()
+    public function testReturnValues(): void
     {
         $this->num->setDataElement($this->toDataString([1, 2, 3]));
         $this->assertEquals([1, 2, 3], $this->num->getValue());

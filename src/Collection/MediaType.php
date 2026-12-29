@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class MediaType extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'MediaProbe supported MIME types',
   'id' => 'MediaType',
   'handler' => 'FileEye\\MediaProbe\\Block\\MediaType',

@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class ContrastInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonContrastInfo',
   'title' => 'Canon ContrastInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

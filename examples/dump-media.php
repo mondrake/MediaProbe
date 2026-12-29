@@ -22,7 +22,7 @@ use Monolog\Handler\StreamHandler;
 use Monolog\Handler\TestHandler;
 use Monolog\Processor\PsrLogMessageProcessor;
 
-function dump_element(ElementInterface $element)
+function dump_element(ElementInterface $element): void
 {
     if ($element instanceof EntryInterface) {
         $ifd_name = $element->getParentElement()->getParentElement()->getAttribute('name') ?: $element->getParentElement()->getAttribute('name');
@@ -43,7 +43,7 @@ function dump_element(ElementInterface $element)
  * @return string human readable file size (2,87 Мб)
  * @author Mogilev Arseny
  */
-function FileSizeConvert($bytes)
+function FileSizeConvert(mixed $bytes): ?string
 {
     $bytes = floatval($bytes);
         $arBytes = array(
@@ -86,6 +86,7 @@ setlocale(LC_ALL, '');
 
 require_once dirname(__FILE__) . '/../vendor/autoload.php';
 
+$argv ??= [];
 $prog = array_shift($argv);
 $file = '';
 $logger = null;

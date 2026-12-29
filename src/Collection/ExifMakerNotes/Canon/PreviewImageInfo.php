@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class PreviewImageInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonPreviewImageInfo',
   'title' => 'Canon PreviewImageInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

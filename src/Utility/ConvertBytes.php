@@ -387,7 +387,7 @@ class ConvertBytes
      * Follows the syntax of base_convert (http://www.php.net/base_convert)
      * Created by Michael Renner @ http://www.php.net/base_convert 17-May-2006 03:24
      */
-    private static function baseConvert(string $numString, int $fromBase, int $toBase)
+    private static function baseConvert(string $numString, int $fromBase, int $toBase): string
     {
 
         $chars = "0123456789abcdefghijklmnopqrstuvwxyz";

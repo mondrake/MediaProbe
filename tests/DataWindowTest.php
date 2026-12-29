@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Utility\ConvertBytes;
 
 class DataWindowTest extends MediaProbeTestCaseBase
 {
-    public function testDataWindow()
+    public function testDataWindow(): void
     {
         $data = new DataString('0123456789ABCDEFGHIJ');
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);
@@ -52,7 +52,7 @@ class DataWindowTest extends MediaProbeTestCaseBase
         $this->assertSame('AB', $window_1_sub2->getBytes(0, 2));
     }
 
-    public function testDataWindowWithNegativeStart()
+    public function testDataWindowWithNegativeStart(): void
     {
         $data = new DataString('0123456789ABCDEFGHIJ');
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);
@@ -64,7 +64,7 @@ class DataWindowTest extends MediaProbeTestCaseBase
         $window_1_sub3 = new DataWindow($window_1, -5);
     }
 
-    public function testDataWindowWithExcessiveSize()
+    public function testDataWindowWithExcessiveSize(): void
     {
         $data = new DataString('0123456789ABCDEFGHIJ');
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);
@@ -75,7 +75,7 @@ class DataWindowTest extends MediaProbeTestCaseBase
         $window_1_sub3 = new DataWindow($window_1, 0, 40);
     }
 
-    public function testReadBytes()
+    public function testReadBytes(): void
     {
         $data = new DataString('abcdefgh');
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);
@@ -148,7 +148,7 @@ class DataWindowTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testReadNumbers1()
+    public function testReadNumbers1(): void
     {
         $data = new DataString("\x01\x02\x03\x04");
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);
@@ -180,7 +180,7 @@ class DataWindowTest extends MediaProbeTestCaseBase
         $this->assertEquals($window->getLong(0), 0x04030201);
     }
 
-    public function testReadNumbers2()
+    public function testReadNumbers2(): void
     {
         $data = new DataString("\x89\xAB\xCD\xEF\x10\x11\x12\x13");
         $data->setByteOrder(ConvertBytes::BIG_ENDIAN);

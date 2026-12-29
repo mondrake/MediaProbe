@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class ExifApp extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'JPEG Exif data',
   'DOMNode' => 'exif',
   'id' => 'Media\\Jpeg\\ExifApp',

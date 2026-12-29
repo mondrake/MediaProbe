@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Tag extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Tag',
   'DOMNode' => 'tag',
   'id' => 'Media\\Tiff\\Tag',

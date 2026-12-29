@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Uuid extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   '__todo' => true,
   'name' => 'CanonUuid',
   'title' => 'Canon Uuid',

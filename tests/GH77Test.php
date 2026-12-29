@@ -7,7 +7,7 @@ use FileEye\MediaProbe\Media;
 
 class GH77Test extends MediaProbeTestCaseBase
 {
-    public function testReturnModel()
+    public function testReturnModel(): void
     {
         $file = dirname(__FILE__) . '/media-samples/image/gh-77.jpg';
 

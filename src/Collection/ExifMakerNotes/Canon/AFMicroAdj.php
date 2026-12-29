@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class AFMicroAdj extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonAFMicroAdj',
   'title' => 'Canon AF Micro Adj',
   'handler' => 'FileEye\\MediaProbe\\Block\\Map',

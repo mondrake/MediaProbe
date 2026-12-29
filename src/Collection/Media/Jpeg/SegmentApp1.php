@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class SegmentApp1 extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'APP1',
   'title' => 'JPEG Application segment 1',
   'payload' => 'variable',

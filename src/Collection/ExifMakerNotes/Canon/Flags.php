@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Flags extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonFlags',
   'title' => 'Canon Flags',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',

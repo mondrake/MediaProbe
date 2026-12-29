@@ -12,7 +12,7 @@ class MisplacedExifTest extends MediaProbeTestCaseBase
 {
     // NOTE: this test relies on the assumption that internal Jpeg::sections order is kept between segment
     // manipulations. It may fail it this changes.
-    public function testRead()
+    public function testRead(): void
     {
         // Image contains non-EXIF APP1 segment ahead of the EXIF one.
         $media = Media::createFromFile(dirname(__FILE__) . '/media-samples/image/broken/misplaced-exif.jpg');

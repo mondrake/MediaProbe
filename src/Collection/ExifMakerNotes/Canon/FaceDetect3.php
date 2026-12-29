@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class FaceDetect3 extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonFaceDetect3',
   'title' => 'Canon FaceDetect3',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

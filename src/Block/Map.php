@@ -118,7 +118,7 @@ class Map extends Index
         return $this->components;
     }
 
-    public function toBytes(int $byte_order = ConvertBytes::LITTLE_ENDIAN, int $offset = 0, $has_next_ifd = false): string
+    public function toBytes(int $byte_order = ConvertBytes::LITTLE_ENDIAN, int $offset = 0, bool $has_next_ifd = false): string
     {
         $mapDataElement = $this->getElement("rawData[@name='mapdata']/entry");
         if ($mapDataElement === null) {

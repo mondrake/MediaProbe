@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Segment extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Generic JPEG data segment',
   'DOMNode' => 'jpegSegment',
   'id' => 'Media\\Jpeg\\Segment',

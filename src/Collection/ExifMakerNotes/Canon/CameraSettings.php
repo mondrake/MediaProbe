@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class CameraSettings extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonCameraSettings',
   'title' => 'Canon Camera Settings',
   'handler' => 'FileEye\\MediaProbe\\Block\\Map',

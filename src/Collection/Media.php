@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Media extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'MediaProbe root media collection',
   'DOMNode' => 'media',
   'id' => 'Media',

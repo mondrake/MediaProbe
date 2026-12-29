@@ -16,14 +16,14 @@ use Symfony\Component\Yaml\Yaml;
 class ExifToolResourceUpdateCommand extends Command
 {
 
-    protected $specDir;
-    protected $exiftoolXml;
+    protected ?string $specDir;
+    protected \SimpleXMLElement|false|null $exiftoolXml;
     //protected $phpExifTags;
 
     /**
      * {@inheritdoc}
      */
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->setName('exiftool-update')
@@ -134,7 +134,7 @@ class ExifToolResourceUpdateCommand extends Command
         return(0);
     }
 
-    protected function updateWithExifTool(InputInterface $input, OutputInterface $output, $collection_file)
+    protected function updateWithExifTool(InputInterface $input, OutputInterface $output, string $collection_file): void
     {
         $spec = Yaml::parse(file_get_contents($collection_file));
 

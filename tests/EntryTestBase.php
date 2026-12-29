@@ -4,11 +4,12 @@ namespace FileEye\MediaProbe\Test;
 
 use FileEye\MediaProbe\Data\DataElement;
 use FileEye\MediaProbe\Model\BlockBase;
+use PHPUnit\Framework\MockObject\MockObject;
 
 class EntryTestBase extends MediaProbeTestCaseBase
 {
-    protected $mockParentElement;
-    protected $mockDataElement;
+    protected MockObject $mockParentElement;
+    protected MockObject $mockDataElement;
 
     public function setUp(): void
     {

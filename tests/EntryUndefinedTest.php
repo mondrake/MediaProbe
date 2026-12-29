@@ -7,7 +7,7 @@ use FileEye\MediaProbe\Entry\Core\Undefined;
 
 class EntryUndefinedTest extends EntryTestBase
 {
-    public function testReturnValues()
+    public function testReturnValues(): void
     {
         $entry = new Undefined($this->mockParentElement, new DataString('foo bar baz'));
         $this->assertEquals(11, $entry->getComponents());

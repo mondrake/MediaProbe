@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class CNTH extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   '__todo' => true,
   'name' => 'CanonCNTH',
   'title' => 'Canon CNTH',

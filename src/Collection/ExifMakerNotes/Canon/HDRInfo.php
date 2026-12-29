@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class HDRInfo extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonHDRInfo',
   'title' => 'Canon HDRInfo',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',

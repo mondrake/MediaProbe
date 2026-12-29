@@ -7,7 +7,7 @@ namespace FileEye\MediaProbe\Entry;
  */
 trait ExifTrait
 {
-    private function canonEv($val)
+    private function canonEv(mixed $val): mixed
     {
         // temporarily make the number positive
         if ($val < 0) {
@@ -31,7 +31,7 @@ trait ExifTrait
     /**
      * xxx @todo
      */
-    protected function parameterToString($val)
+    protected function parameterToString(mixed $val): mixed
     {
         if ($val === 0) {
             return 'Normal';
@@ -49,7 +49,7 @@ trait ExifTrait
     /**
      * xxx @todo
      */
-    protected function fractionToString($val)
+    protected function fractionToString(mixed $val): mixed
     {
         if (isset($val)) {
             $val *= 1.00001;    # avoid round-off errors
@@ -71,7 +71,7 @@ trait ExifTrait
     /**
      * xxx @todo
      */
-    protected function exposureTimeToString($val)
+    protected function exposureTimeToString(mixed $val): mixed
     {
         if ($val < 0.25001 and $val > 0) {
             return sprintf("1/%d", (int) (0.5 + 1 / $val));
@@ -82,7 +82,7 @@ trait ExifTrait
     /**
      * xxx @todo
      */
-    protected function timeZoneToString($min)
+    protected function timeZoneToString(mixed $min): mixed
     {
         $sign = $min < 0 ? '-' : '+';
         $min = $min < 0 ? -$min : $min;

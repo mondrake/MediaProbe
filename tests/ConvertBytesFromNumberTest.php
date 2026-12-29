@@ -9,7 +9,7 @@ use FileEye\MediaProbe\Utility\ConvertBytes;
 
 class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
 {
-    public function testLong64Little()
+    public function testLong64Little(): void
     {
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x00", ConvertBytes::fromLong64('0', ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x01", ConvertBytes::fromLong64('72057594037927936', ConvertBytes::LITTLE_ENDIAN));
@@ -38,7 +38,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testLong64Big()
+    public function testLong64Big(): void
     {
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x00", ConvertBytes::fromLong64('0', ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x01", ConvertBytes::fromLong64('1', ConvertBytes::BIG_ENDIAN));
@@ -67,7 +67,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testLongLittle()
+    public function testLongLittle(): void
     {
         $this->assertSame("\x00\x00\x00\x00", ConvertBytes::fromLong(0, ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x00\x00\x01", ConvertBytes::fromLong(16777216, ConvertBytes::LITTLE_ENDIAN));
@@ -86,7 +86,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         ConvertBytes::fromLong(-1, ConvertBytes::LITTLE_ENDIAN);
     }
 
-    public function testLongBig()
+    public function testLongBig(): void
     {
         $this->assertSame("\x00\x00\x00\x00", ConvertBytes::fromLong(0, ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x00\x00\x01", ConvertBytes::fromLong(1, ConvertBytes::BIG_ENDIAN));
@@ -105,7 +105,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         ConvertBytes::fromLong(-1, ConvertBytes::BIG_ENDIAN);
     }
 
-    public function testSignedLong64Little()
+    public function testSignedLong64Little(): void
     {
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x00", ConvertBytes::fromSignedLong64('0', ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x01", ConvertBytes::fromSignedLong64('72057594037927936', ConvertBytes::LITTLE_ENDIAN));
@@ -135,7 +135,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testSignedLong64Big()
+    public function testSignedLong64Big(): void
     {
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x00", ConvertBytes::fromSignedLong64('0', ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x00\x00\x00\x00\x00\x00\x01", ConvertBytes::fromSignedLong64('1', ConvertBytes::BIG_ENDIAN));
@@ -165,7 +165,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testSignedLongLittle()
+    public function testSignedLongLittle(): void
     {
         $this->assertSame("\x00\x00\x00\x00", ConvertBytes::fromSignedLong(0, ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x00\x00\x01", ConvertBytes::fromSignedLong(16777216, ConvertBytes::LITTLE_ENDIAN));
@@ -182,7 +182,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         $this->assertSame("\xFF\xFF\xFF\xFF", ConvertBytes::fromSignedLong(-1, ConvertBytes::LITTLE_ENDIAN));
     }
 
-    public function testSignedLongBig()
+    public function testSignedLongBig(): void
     {
         $this->assertSame("\x00\x00\x00\x00", ConvertBytes::fromSignedLong(0, ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x00\x00\x01", ConvertBytes::fromSignedLong(1, ConvertBytes::BIG_ENDIAN));
@@ -199,7 +199,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         $this->assertSame("\xFF\xFF\xFF\xFF", ConvertBytes::fromSignedLong(-1, ConvertBytes::BIG_ENDIAN));
     }
 
-    public function testShortLittle()
+    public function testShortLittle(): void
     {
         $this->assertSame("\x00\x00", ConvertBytes::fromShort(0, ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x01", ConvertBytes::fromShort(256, ConvertBytes::LITTLE_ENDIAN));
@@ -226,7 +226,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testShortBig()
+    public function testShortBig(): void
     {
         $this->assertSame("\x00\x00", ConvertBytes::fromShort(0, ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x01", ConvertBytes::fromShort(1, ConvertBytes::BIG_ENDIAN));
@@ -253,7 +253,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testSignedShortLittle()
+    public function testSignedShortLittle(): void
     {
         $this->assertSame("\x00\x00", ConvertBytes::fromSignedShort(0, ConvertBytes::LITTLE_ENDIAN));
         $this->assertSame("\x00\x01", ConvertBytes::fromSignedShort(256, ConvertBytes::LITTLE_ENDIAN));
@@ -280,7 +280,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testSignedShortBig()
+    public function testSignedShortBig(): void
     {
         $this->assertSame("\x00\x00", ConvertBytes::fromSignedShort(0, ConvertBytes::BIG_ENDIAN));
         $this->assertSame("\x00\x01", ConvertBytes::fromSignedShort(1, ConvertBytes::BIG_ENDIAN));
@@ -307,7 +307,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testByte()
+    public function testByte(): void
     {
         $this->assertSame("\x00", ConvertBytes::fromByte(0));
         $this->assertSame("\x01", ConvertBytes::fromByte(1));
@@ -333,7 +333,7 @@ class ConvertBytesFromNumberTest extends MediaProbeTestCaseBase
         }
     }
 
-    public function testSignedByte()
+    public function testSignedByte(): void
     {
         $this->assertSame("\x00", ConvertBytes::fromSignedByte(0));
         $this->assertSame("\x01", ConvertBytes::fromSignedByte(1));

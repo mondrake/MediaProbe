@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class UnknownTag extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Unknown Tag',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Tag',
   'DOMNode' => 'tag',

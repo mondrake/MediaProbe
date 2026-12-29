@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class VoidCollection extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'title' => 'Void collection.',
   'id' => 'VoidCollection',
   'handler' => 'FileEye\\MediaProbe\\Block\\VoidCollection',

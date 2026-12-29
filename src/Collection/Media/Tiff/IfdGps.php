@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class IfdGps extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'GPS',
   'title' => 'GPS IFD',
   'handler' => 'FileEye\\MediaProbe\\Block\\Media\\Tiff\\Ifd',

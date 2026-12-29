@@ -12,7 +12,7 @@ use FileEye\MediaProbe\Collection\CollectionBase;
 
 class Processing extends CollectionBase {
 
-  protected static $map = array (
+  protected static array $map = array (
   'name' => 'CanonProcessing',
   'title' => 'Canon Processing',
   'handler' => 'FileEye\\MediaProbe\\Block\\Index',
